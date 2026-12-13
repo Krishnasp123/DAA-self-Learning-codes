@@ -1,5 +1,4 @@
 // Lab 1(a): Strassen's Matrix Multiplication vs. Conventional Multiplication
-// Course: Design and Analysis of Algorithms (26ECSC202)
 
 #include <iostream>
 #include <vector>
